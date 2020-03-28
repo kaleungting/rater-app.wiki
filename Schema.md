@@ -1,1 +1,24 @@
 # Schema
+
+## User
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| username        | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
+## Business
+| column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| id            | integer   | not null, primary key     |
+| business_name | string    | not null, unique          |
+| address       | string    | not null, unique          |
+| ratings       | string    |                           |
+| phone_number  | string    | not null, indexed, unique |
+| cuisine_type  | string    | not null                  |
+| opening_hours | string    | not null                  |
+| price_range   | string    | not null                  |
