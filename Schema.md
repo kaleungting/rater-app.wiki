@@ -19,7 +19,7 @@
 | id            | integer   | not null, primary key     |
 | business_name | string    | not null, indexed unique  |
 | address       | string    | not null, unique          |
-| ratings       | string    |                           |
+| ratings       | integer   |                           |
 | phone_number  | string    | not null, indexed, unique |
 | cuisine_type  | string    | not null                  |
 | opening_hours | string    | not null                  |
@@ -32,6 +32,7 @@
 | body        | string    | not null                |
 | author_id   | integer   | not null                |
 | business_id | integer   | not null                |
+| rating      | integer   | not null                |
 | created_at  | datetime  | not null                |
 | updated_at  | datetime  | not null                |
 
