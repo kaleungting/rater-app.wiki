@@ -17,13 +17,16 @@
 | column name   | data type | details                   |
 |---------------|-----------|---------------------------|
 | id            | integer   | not null, primary key     |
-| business_name | string    | not null, indexed unique  |
+| business_name | string    | not null, indexed, unique |
 | address       | string    | not null, unique          |
 | ratings       | integer   |                           |
 | phone_number  | string    | not null, indexed, unique |
 | cuisine_type  | string    | not null                  |
 | opening_hours | string    | not null                  |
 | price_range   | string    | not null                  |
+
+index on business_name, address, phone_number, unique: true
+
 
 ## Review
 | column name | data type | details                 |
