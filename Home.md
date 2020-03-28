@@ -12,9 +12,9 @@ Rater
 * Filters search results by type/price/cuisine
 * Sorts search results by most reviewed/highest rated
 # 6. Reviews / ratings
-* 
+* Logged in users can write reviews and upload photos
+* Logged in users can give it a rating of 1-5 stars
+* Users can view read reviews on business pages
 # 7. Map
-*
-Bonus: Mark reviews funny, cool, useful etc.
-Bonus: Profile
-Bonus: Friends
+* Displays available restaurants on the map
+* List of restaurants will re-render as map gets dragged  
