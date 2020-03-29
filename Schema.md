@@ -8,24 +8,28 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| photo_id        | integer   | not null                  |
+| img_url         | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 * index on `username, email, session_token, unique: true`
 
 ## Business
-| column name   | data type | details                   |
-|---------------|-----------|---------------------------|
-| id            | integer   | not null, primary key     |
-| business_name | string    | not null, indexed, unique |
-| address       | string    | not null, unique          |
-| ratings       | integer   |                           |
-| phone_number  | string    | not null, indexed, unique |
-| cuisine_type  | string    | not null                  |
-| opening_hours | string    | not null                  |
-| price_range   | string    | not null                  |
-
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, indexed     |
+| address     | string    | not null, indexed     |
+| city        | string    | not null, indexed     |
+| state       | string    | not null, indexed     |
+| zipcode     | string    | not null, indexed     |
+| phone       | string    |                       |
+| url         | string    | not null              |
+| img_url     | string    | not null              |
+| latitude    | float     |                       |
+| longitude   | float     |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 index on business_name, address, phone_number, unique: true
 
 
