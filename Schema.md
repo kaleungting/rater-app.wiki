@@ -30,7 +30,6 @@
 | longitude   | float     |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-index on business_name, address, phone_number, unique: true
 
 
 ## Review
