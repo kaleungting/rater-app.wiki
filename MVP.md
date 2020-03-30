@@ -27,5 +27,8 @@ Rater
 * List of restaurants will re-render as map gets dragged 
 ## 7. Production README
 `0.5 days`
+***
+Bonus
+
 ## 8. Reaction
 * Users can add reactions(useful, funny, cool) to reviews.
