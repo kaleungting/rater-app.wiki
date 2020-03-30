@@ -28,7 +28,7 @@ Rater
 ## 7. Production README
 `0.5 days`
 ***
-Bonus
+## Bonus
 
 ## 8. Reaction
 * Users can add reactions(useful, funny, cool) to reviews.
