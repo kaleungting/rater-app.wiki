@@ -1,4 +1,3 @@
-```Javascript
 {
     entities: {
         reviews: {
@@ -79,9 +78,11 @@
                 city: "New York",
                 state: "NY",
                 zipcode: "10013",
+                opening_hours: "11AM-10PM",
                 latitude: 40.717960,
                 longitude: -74.004656,
-                reviewIds: [1, 3]
+                reviewIds: [1, 3],
+                categoryId: [1],
             }
             2: {
                 id: 2,
@@ -90,9 +91,11 @@
                 city: "New York",
                 state: "NY",
                 zipcode: "10013",
+                opening_hours: "5AM-5PM",
                 latitude: 40.722085,
                 longitude: -74.003374,
-                reviewIds: [2, 6]
+                reviewIds: [2, 6],
+                categoryId: [2, 5],
             }
             3: {
                 id: 3,
@@ -101,9 +104,11 @@
                 city: "New York",
                 state: "NY",
                 zipcode: "10012",
+                opening_hours: "2PM-12AM",
                 latitude: 40.722778,
                 longitude: -73.996093,
-                reviewIds: [5]
+                reviewIds: [5],
+                categoryId: [3],
             }
             4: {
                 id: 4,
@@ -112,9 +117,33 @@
                 city: "New York",
                 state: "NY",
                 zipcode: "10012",
+                opening_hours: "5PM-3AM",
                 latitude: 40.722681,
                 longitude: -73.998448,
-                reviewIds: [4]
+                reviewIds: [4],
+                categoryId: [4],
+            }
+        }
+        categories: {
+            1: {
+                id: 1,
+                category_name: "Indian",
+            }
+            2: {
+                id: 2,
+                category_name: "Cafe",
+            }
+            3: {
+                id: 3,
+                category_name: "Peruvian",
+            }
+            4: {
+                id: 4,
+                category_name: "Mexican",
+            }
+            5: {
+                id: 5,
+                category_name: "American",
             }
         }
     },
