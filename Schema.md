@@ -39,8 +39,8 @@
 |-------------|-----------|-------------------------|
 | id          | integer   | not null, primary key   |
 | body        | string    | not null                |
-| author_id   | integer   | not null                |
-| business_id | integer   | not null                |
+| author_id   | integer   | not null, indexed       |
+| business_id | integer   | not null, indexed       |
 | rating      | integer   | not null                |
 | created_at  | datetime  | not null                |
 | updated_at  | datetime  | not null                |
@@ -57,5 +57,5 @@ validates `:author_id, uniqueness: { scope: :business_id }`
 | column_name   | data_type | details                 |
 |---------------|-----------|-------------------------|
 | id            | integer   | not null, primary key   |
-| category_id   | integer   | not null                |
-| business_id   | integer   | not null                |
+| category_id   | integer   | not null, indexed       |
+| business_id   | integer   | not null, indexed       |
