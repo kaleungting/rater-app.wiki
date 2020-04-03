@@ -127,19 +127,19 @@
         categories: {
             1: {
                 id: 1,
-                category_name: "Indian",
+                cuisine_type: "Indian",
             }
             2: {
                 id: 2,
-                category_name: "Cafe",
+                cuisine_type: "Cafe",
             }
             3: {
                 id: 3,
-                category_name: "Peruvian",
+                cuisine_type: "Peruvian",
             }
             4: {
                 id: 4,
-                category_name: "Mexican",
+                cuisine_type: "Mexican",
             }
             5: {
                 id: 5,
