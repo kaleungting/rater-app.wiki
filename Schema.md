@@ -27,6 +27,7 @@
 | zipcode     | string    | not null, indexed     |
 | phone       | string    |                       |
 | price_range | string    |                       |
+| opening_hours | string    |                       |
 | url         | string    | not null              |
 | latitude    | float     |                       |
 | longitude   | float     |                       |
