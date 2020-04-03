@@ -20,7 +20,8 @@ Rater
 `2 days`
 * Logged in users can write reviews and upload photos
 * Logged in users can give it a rating of 1-5 stars
-* Users can view read reviews on business pages
+* Users can view the average rating of a business
+* Users can read reviews on business pages
 ## 6. Map
 `1 day`
 * Displays available restaurants on the map
