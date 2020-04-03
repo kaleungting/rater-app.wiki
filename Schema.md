@@ -21,9 +21,9 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null, indexed     |
-| address     | string    | not null, indexed     |
-| city        | string    | not null, indexed     |
-| state       | string    | not null, indexed     |
+| address     | string    | not null              |
+| city        | string    | not null              |
+| state       | string    | not null              |
 | zipcode     | string    | not null, indexed     |
 | phone       | string    |                       |
 | price_range | string    |                       |
