@@ -52,7 +52,7 @@ validates `:author_id, uniqueness: { scope: :business_id }`
 | column_name   | data_type | details                 |
 |---------------|-----------|-------------------------|
 | id            | integer   | not null, primary key   |
-| category_name | string    | not null                |
+| cuisine_name  | string    | not null                |
 
 ## business_categories
 | column_name   | data_type | details                 |
