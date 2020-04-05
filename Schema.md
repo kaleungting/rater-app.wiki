@@ -28,7 +28,6 @@
 | phone       | string    |                       |
 | price_range | string    |                       |
 | opening_hours | string    |                       |
-| url         | string    | not null              |
 | latitude    | float     |                       |
 | longitude   | float     |                       |
 | created_at  | datetime  | not null              |
