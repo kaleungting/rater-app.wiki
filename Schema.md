@@ -24,7 +24,8 @@
 | address     | string    | not null              |
 | city        | string    | not null              |
 | state       | string    | not null              |
-| zipcode     | string    | not null, indexed     |
+| zipcode     | string    | not null,             |
+| url         | string    | not null,             |
 | phone       | string    |                       |
 | price_range | string    |                       |
 | opening_hours | string    |                       |
